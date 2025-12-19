@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Application x:Class="ArduinoCommander.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:utils="clr-namespace:ArduinoCommander.Utilities"
+             StartupUri="MainWindow.xaml">
+
+    <Application.Resources>
+        <!-- КОНВЕРТЕР (обязательно) -->
+        <utils:ColorToBrushConverter x:Key="ColorToBrushConverter"/>
+
+        <!-- КИСТИ - ПРОЗРАЧНЫЕ ДЛЯ ДИЗАЙНЕРА -->
+        <SolidColorBrush x:Key="TextSecondaryBrush" Color="Transparent"/>
+        <SolidColorBrush x:Key="BackgroundBrush" Color="Transparent"/>
+        <SolidColorBrush x:Key="CardBrush" Color="Transparent"/>
+        <SolidColorBrush x:Key="HeaderBrush" Color="Transparent"/>
+        <SolidColorBrush x:Key="TextPrimaryBrush" Color="Transparent"/>
+        <SolidColorBrush x:Key="PrimaryBrush" Color="Transparent"/>
+        <SolidColorBrush x:Key="AccentBrush" Color="Transparent"/>
+        <SolidColorBrush x:Key="ErrorBrush" Color="Transparent"/>
+        <SolidColorBrush x:Key="WarningBrush" Color="Transparent"/>
+
+        <!-- СТИЛЬ КНОПКИ (без фона!) -->
+        <Style x:Key="ModernButton" TargetType="Button">
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Padding" Value="15,10"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <!-- НЕ добавляем Background здесь! -->
+        </Style>
+    </Application.Resources>
+
+</Application>
